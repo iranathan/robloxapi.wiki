@@ -71,7 +71,7 @@ Get a users profile
 
 ***
 
-#Requires Auth:
+# Requires Auth:
 
 ***
 
