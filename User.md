@@ -1,0 +1,123 @@
+# Class User:
+
+***
+
+### IdByUsername
+
+Gets a username by a roblox id.
+
+**Parameters**
+
+- Id (A roblox id)
+
+**Returns**
+
+- A dict including an ID
+
+**Example**
+```Python
+import robloxapi
+rbx = robloxapi.client()
+Id = rbx.IdByUsername(id)
+```
+
+***
+
+###UsernameById
+
+Gets an ID from a Username
+
+**Parameters**
+
+- Username (A roblox username)
+
+**Returns**
+
+-Id 
+
+**Example**
+
+```Python
+import robloxapi
+rbx = robloxapi.client()
+Id = rbx.UsernameById(id)
+```
+
+***
+
+### getProfile
+
+Get a users profile 
+
+**Parameters**
+
+-Id (A roblox ID)
+
+**Returns**
+
+-Dict:
+* username
+* id
+* avatar_url (Image url of users avatar)
+* blurb (User's blurb)
+* Dict bc:
+   * type (NBC, BC, TBC, OBC)
+   * image_url (Image of bc type)
+* Dict count:
+   * FollowersCount (Number of follows)
+   * FollowingsCount (Number of followings)
+   * FriendsCount: (Number of friends)
+* badges (List of badges user has)
+
+***
+
+#Requires Auth:
+
+***
+
+### send_message
+
+Send a message to a user
+
+**Parameters**
+
+- receiver_id (a roblox id)
+- subject (message subject)
+- body (message body)
+
+**Returns**
+
+- Dict (Failed or not)
+
+***
+
+### block_user
+
+Blocks a roblox user
+
+**Parameters**
+
+- Id (A roblox id)
+
+**Returns**
+
+- True/False
+
+***
+
+### unblock_user
+
+Unblocks a roblox user
+
+**Parameters**
+
+- Id (A roblox id)
+
+**Returns**
+
+- True/False
+
+***
+
+
+
