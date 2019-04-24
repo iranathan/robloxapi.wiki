@@ -33,7 +33,7 @@ Gets an ID from a Username
 
 **Returns**
 
--Id 
+- Id 
 
 **Example**
 
@@ -51,11 +51,11 @@ Get a users profile
 
 **Parameters**
 
--Id (A roblox ID)
+- Id (A roblox ID)
 
 **Returns**
 
--Dict:
+- Dict:
 * username
 * id
 * avatar_url (Image url of users avatar)
