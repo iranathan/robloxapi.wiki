@@ -55,19 +55,19 @@ Get a users profile
 
 **Returns**
 
-- Dict:
-* username
-* id
-* avatar_url (Image url of users avatar)
-* blurb (User's blurb)
-* Dict bc:
-   * type (NBC, BC, TBC, OBC)
-   * image_url (Image of bc type)
-* Dict count:
-   * FollowersCount (Number of follows)
-   * FollowingsCount (Number of followings)
-   * FriendsCount: (Number of friends)
-* badges (List of badges user has)
+* Dict:
+   * username
+   * id
+   * avatar_url (Image url of users avatar)
+   * blurb (User's blurb)
+   * Dict bc:
+      * type (NBC, BC, TBC, OBC)
+      * image_url (Image of bc type)
+   * Dict count:
+      * FollowersCount (Number of follows)
+      * FollowingsCount (Number of followings)
+      * FriendsCount: (Number of friends)
+   * badges (List of badges user has)
 
 ***
 
