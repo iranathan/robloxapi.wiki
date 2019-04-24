@@ -23,7 +23,7 @@ Id = rbx.IdByUsername(id)
 
 ***
 
-###UsernameById
+### UsernameById
 
 Gets an ID from a Username
 
