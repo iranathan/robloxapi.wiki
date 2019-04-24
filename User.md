@@ -18,12 +18,12 @@ Gets a username by a roblox id.
 ```Python
 import robloxapi
 rbx = robloxapi.client()
-Id = rbx.IdByUsername(id)
+Id = rbx.User.IdByUsername(id)
 ```
 
 ***
 
-### UsernameById
+###UsernameById
 
 Gets an ID from a Username
 
@@ -33,14 +33,14 @@ Gets an ID from a Username
 
 **Returns**
 
-- Id 
+-Id 
 
 **Example**
 
 ```Python
 import robloxapi
 rbx = robloxapi.client()
-Id = rbx.UsernameById(id)
+Id = rbx.User.UsernameById(id)
 ```
 
 ***
@@ -51,27 +51,36 @@ Get a users profile
 
 **Parameters**
 
-- Id (A roblox ID)
+-Id (A roblox ID)
 
 **Returns**
 
-* Dict:
-   * username
-   * id
-   * avatar_url (Image url of users avatar)
-   * blurb (User's blurb)
-   * Dict bc:
-      * type (NBC, BC, TBC, OBC)
-      * image_url (Image of bc type)
-   * Dict count:
-      * FollowersCount (Number of follows)
-      * FollowingsCount (Number of followings)
-      * FriendsCount: (Number of friends)
-   * badges (List of badges user has)
+-Dict:
+* username
+* id
+* avatar_url (Image url of users avatar)
+* blurb (User's blurb)
+* Dict bc:
+   * type (NBC, BC, TBC, OBC)
+   * image_url (Image of bc type)
+* Dict count:
+   * FollowersCount (Number of follows)
+   * FollowingsCount (Number of followings)
+   * FriendsCount: (Number of friends)
+* badges (List of badges user has)
+
+
+**Example**
+
+```Python
+import robloxapi
+rbx = robloxapi.client()
+profile = rbx.User.getProfile(id)
+```
 
 ***
 
-# Requires Auth:
+#Requires Auth:
 
 ***
 
@@ -89,6 +98,14 @@ Send a message to a user
 
 - Dict (Failed or not)
 
+**Example**
+
+```Python
+import robloxapi
+rbx = robloxapi.client('COOKIE HERE')
+profile = rbx.User.send_message(receiver_id, subject, body)
+```
+
 ***
 
 ### block_user
@@ -103,6 +120,16 @@ Blocks a roblox user
 
 - True/False
 
+**Example**
+
+```Python
+import robloxapi
+rbx = robloxapi.client('COOKIE HERE')
+profile = rbx.User.block_user(Id)
+```
+
+
+
 ***
 
 ### unblock_user
@@ -116,6 +143,14 @@ Unblocks a roblox user
 **Returns**
 
 - True/False
+
+**Example**
+
+```Python
+import robloxapi
+rbx = robloxapi.client('COOKIE HERE')
+profile = rbx.User.unblock_user(Id)
+```
 
 ***
 
