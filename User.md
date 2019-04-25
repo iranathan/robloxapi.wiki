@@ -154,5 +154,30 @@ profile = rbx.User.unblock_user(Id)
 
 ***
 
+### ReportUser (NOT TESTED YET)
+
+reports a user to roblox (it wont they dont read shit)
+
+**Parameters**
+
+- Id (Roblox id)
+- Tag: (int)
+  *  1 = Inappropriate Language - Profanity & Adult Content
+  *  2 = Asking for or Giving Priver Information
+  *  3 = Bullying, Harassment, Hate Speech
+  *  4 = Dating (wtf)
+  *  5 = Exploiting, Cheating, Spamming
+  *  6 = Account Theft - Phishing, Hacking, Trading
+  *  7 = Inappropriate Content - Place, Image, Model
+  *  8 = Real Life Threats & Suicide Threats
+  *  9 = Other Rule violation
+- Comment (Comment with report)
+
+**Returns**
+
+--None (going to be updated soon)
+
+**
+
 
 
