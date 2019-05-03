@@ -80,7 +80,7 @@ profile = rbx.User.getProfile(id)
 
 ***
 
-#Requires Auth:
+# Requires Auth:
 
 ***
 
